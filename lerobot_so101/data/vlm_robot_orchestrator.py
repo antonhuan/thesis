@@ -1250,7 +1250,7 @@ def count_cap(sets: dict | None, findings: list[dict] | None) -> dict | None:
 # servo seen from overhead (run_2026-09-06_05-15-21 planned "put the black object in the
 # tray"); matched as the phrase, so a real black item with a name of its own survives.
 SURVEY_FIXTURE_WORDS = ("tray", "table", "robot", "arm", "gripper", "hand", "wire",
-                        "cable", "label", "surface", "camera", "cord", "black object")
+                        "cable", "label", "surface", "camera", "cord", "black object", "tripod")
 
 
 # ---------------------------------------------------------------------------
